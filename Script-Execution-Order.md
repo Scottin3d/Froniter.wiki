@@ -7,4 +7,4 @@
 
 # Update()
 * Most MonoBehaviour will not use update.
-* Input listening should be handled **only ** in the InputHandler.
+* Input listening should be handled **only** in the InputHandler.
