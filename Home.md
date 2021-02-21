@@ -1,5 +1,5 @@
 
-![Frontier Title](https://imgur.com/BbipvnM.png)
+![Frontier Title](https://imgur.com/UWeVjQl.png)
 
 # Welcome to the Frontier wiki!
 
